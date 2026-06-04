@@ -14,14 +14,38 @@
     <main>
       <form>
         <!-- write your html here-->
-        <!-- 
-          try writing out the requirements first as comments
-        this will also help you fill in your PR message later-->
-      </form>
-    </main>
-    <footer>
+        <!-- 1. Name -->
+         <label for="name">Name:</label><br>
+         <input type="text" id="name" name="name" pattern=".*\S.*\S.*"required><br><br>
+        <!-- 2. Email -->
+         <label for="email">Email:</label><br>
+         <input type="email" id="email" name="email" required><br><br>
+        <!-- 3. Colour -->
+          <label for="colour">Colour:</label><br>
+          <select id="colour" name="colour" required>
+            <option value="">Select a colour</option>
+            <option value="red">Red</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+          </select><br><br>
+        <!-- 4. Size -->
+          <label for="size">Size:</label><br>
+          <select id="size" name="size" required>
+            <option value="">Select a size</option>
+            <option value="extra-small">Extra Small</option>
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+            <option value="extra-large">Extra Large</option>
+            <option value="extra-extra-large">Extra Extra Large</option>
+          </select><br><br>
+        <!-- Submit Button -->
+          <button type="submit">Submit</button >
+        </form>
+      </main>
+      <footer>
       <!-- change to your name-->
-      <p>By HOMEWORK SOLUTION</p>
+      <p>By Fahman Stores</p>
     </footer>
   </body>
 </html>
